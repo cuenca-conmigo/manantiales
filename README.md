@@ -64,7 +64,7 @@ Todo lo que muestra el mapa sale de `data/reserva.geojson`. Cada elemento lleva 
 La ficha de cada sitio muestra:
 
 - La **descripción**, o un aviso de que se va a sumar próximamente.
-- El **audio**, solo si el sitio tiene. Se titula con `audio_titulo` ("Escuchar testimonio" en La Agüita y la Pileta de Rizzo) o, si falta, "Escuchar".
+- El **audio**, solo si el sitio tiene. Se titula con `audio_titulo` ("Escuchar testimonio" en los audios de vecinos: La Agüita, la Pileta de Rizzo, la Vertiente Agua del Peñón, la Roca La Tortuga, la Plaza Don Firmo y los ranchos Moreno y Pastor Cortez) o, si falta, "Escuchar".
 - Un **carrusel** con los `videos` primero (con su portada y un botón de reproducir) y después las `fotos`. Todo se abre en grande en un visor sobre la página.
 
 Subtipos con ícono (en `js/iconos.js`): `puesto`, `banadero`, `toma-agua`, `vado` (patrimonio rural), `pirca`, `mortero` (patrimonio arqueológico), `naciente`, `plaza`, `cerro`, `piedra`, `arbol`, `cancha`, `virgen`, `mirador`, `cueva` (patrimonio natural, paisajístico y simbólico), `camino` (patrimonio vial) y `guardaparques` (referencias). Para sumar uno nuevo, agregar su dibujo y su nombre en `js/iconos.js`.
